@@ -1,59 +1,53 @@
-# 🌐 Personal Portfolio
-
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=111111&center=true&vCenter=true&width=600&lines=Data+%C2%B7+AI+Automation+%C2%B7+Web+Development;What+I+can+do+and+what+I%27ve+done;Built+with+HTML+%2B+CSS+%2B+vanilla+JS)
+# Jeel Faldu
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Data+%C2%B7+AI+Automation+%C2%B7+Web+Development;Shipped+a+live+HIPAA-compliant+AI+platform;28+projects+%C2%B7+8+of+12+Code+Jams+won)
+
+**Data analysis · Data science and machine learning · AI automation · CRM · Web development**
+
+Riverside, California · Healthcare services, education and hotel experience
+
+[![Live site](https://img.shields.io/badge/Visit_the_site-jeelfaldu7.github.io-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jeelfaldu7.github.io)
 
 </div>
 
 ---
 
-Live site: **[jeelfaldu7.github.io](https://jeelfaldu7.github.io)**
+## About this repo
 
-A hand-coded, single-file portfolio built with plain HTML, CSS and a little JavaScript. It shows what I can do and what I have done: the areas I work in, a detailed case study of a production AI platform, my contract work, selected projects, and how to reach me.
+This is the source of my personal portfolio site. It shows what I can do and what I have done, so anyone can see all of my work in one place without opening each repository.
 
----
-
-## ✨ Features
-
-- One `index.html`, no frameworks, no build step, one small script
-- Dark by default, with a light mode toggle that remembers the visitor's choice
-- Code-editor style hero card summarizing the production platform
-- Six featured projects up front, a Show all button for all 28, and a filter bar with live counts
-- Read more on each card and the case study, and tabs in About, so the page stays short
-- Case study with a diagram of the multi-agent platform
-- Soft scroll reveals and hover motion, turned off for visitors who prefer reduced motion
-- Responsive layout for phones, tablets and desktop, with accessible focus styles
-
----
-
-## 🗂 Sections
-
-| Section | What's inside |
+| | |
 |---|---|
-| **Hero** | Headline, the areas I work in, availability badge, code-editor card |
-| **Stats** | 28 projects · 8 of 12 Code Jams won · 9 orchestrated agents · 8+ hours of reporting saved weekly |
-| **What I can do** | AI automation, data analysis and dashboards, CRM, websites and web apps, cloud and data security, ML and responsible AI |
-| **How I work** | Habits from real production work |
-| **What I've done** | Case study of the home-care operations platform, plus Zidian Partners and Insight7 |
-| **Projects** | 6 featured, all 28 on demand, filter bar, results and links |
-| **About** | Tabs for background, experience, education and tools |
-| **Get in touch** | Email, LinkedIn, GitHub, Kaggle |
+| 🏥 **Case study** | A live, HIPAA-compliant multi-agent operations platform for a California home-care provider, and its move to AWS |
+| 🧰 **What I can do** | AI agents and automation, data analysis and dashboards, CRM, websites and web apps, cloud and data security, machine learning |
+| 📂 **Projects** | All 28 projects with results and links, 6 featured up front, filterable by type |
+| 🏆 **Track record** | 8 of 12 Code Jams won: 3 audience awards and 5 top judge scores |
+| 👤 **About** | Background, experience, education and tools, in tabs |
 
----
+## Built with
 
-## 🛠 Built With
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-181717?style=for-the-badge&logo=github&logoColor=white)
+One hand-coded `index.html`, no frameworks and no build step. Dark mode by default with a light mode switch, a filterable project grid, and short sections with "Read more" so the page stays easy to scan.
 
----
+## Connect
 
-## 🚀 Deploy
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jeelfaldu7-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeelfaldu7/)
+[![GitHub](https://img.shields.io/badge/GitHub-jeelfaldu7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeelfaldu7)
+[![Kaggle](https://img.shields.io/badge/Kaggle-jeelfaldu7124-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/jeelfaldu7124)
+[![Email](https://img.shields.io/badge/Email-jeel.faldu7%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeel.faldu7@gmail.com)
 
-This repo deploys automatically via **GitHub Pages** from the `main` branch. Changes go live about a minute after a push.
+<details>
+<summary>How to update the site</summary>
+
+<br>
+
+GitHub Pages publishes `index.html` from the `main` branch, usually about a minute after each change. The file must be named exactly `index.html`.
 
 From PowerShell, inside the repo folder, run each line on its own:
 
@@ -63,25 +57,4 @@ git commit -m "Update portfolio"
 git push origin main
 ```
 
----
-
-## 📁 Structure
-
-```
-jeelfaldu7.github.io/
-├── index.html        # Entire site, single file
-└── README.md         # This file
-```
-
----
-
-## 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeelfaldu7/)
-[![GitHub](https://img.shields.io/badge/GitHub-jeelfaldu7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeelfaldu7)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-111111?style=for-the-badge&logo=github&logoColor=white)](https://jeelfaldu7.github.io)
-[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeel.faldu7@gmail.com)
-
----
-
-*Part of the [jeelfaldu7](https://github.com/jeelfaldu7) GitHub profile. See the main README for the full project list.*
+</details>
