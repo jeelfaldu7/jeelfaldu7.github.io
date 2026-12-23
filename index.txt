@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeel Faldu · Data, AI Automation and Web Development</title>
+<meta name="claude:search" content="A personal portfolio website for a data, AI automation and web developer. Visitors read what he can do, a detailed case study of a production agent platform, other contract work, selected projects and contact details. Clean white and black layout with concrete grey bands, a line drawing of a system diagram and one yellow highlight. A developer portfolio or personal site.">
+<meta name="author" content="Jeel Faldu">
+<meta name="description" content="Jeel Faldu, based in Riverside, CA, working in data analysis, data science and machine learning, AI automation, CRM management and web development. Shipped a live HIPAA-compliant multi-agent platform and led its move to AWS.">
+<link rel="canonical" href="https://jeelfaldu7.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jeelfaldu7.github.io/">
+<meta property="og:title" content="Jeel Faldu · Data, AI Automation and Web Development">
+<meta property="og:description" content="AI agents, workflow automation, production apps and dashboards for small teams. Shipped a live HIPAA-compliant multi-agent platform and led its AWS migration.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#1a1a19);
+  --ink:light-dark(#111111,#f1f1ee);
+  --ink2:light-dark(#4a4a47,#bdbdb7);
+  --plane:light-dark(#d8d8d4,#2a2a28);
+  --plane2:light-dark(#efefec,#222221);
+  --line:light-dark(#c4c4bf,#3d3d3a);
+  --hi:#ffe600;
+  --max:1240px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2.5px solid var(--ink);outline-offset:3px}
+h1,h2,h3,h4,p,ul{margin:0}
+.w{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:700;text-decoration:none;letter-spacing:-.01em}
+.brand span{font-weight:400;color:var(--ink2)}
+.links{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:15px;color:var(--ink2)}
+.links a:hover{color:var(--ink)}
+@media(max-width:760px){.links a:not(.k){display:none}.brand span{display:none}}
+/* hero */
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(40px,6vw,72px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+.avail{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600;background:var(--hi);color:#111;padding:6px 12px;margin-bottom:26px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#111;display:block}
+h1{font-size:clamp(38px,5.6vw,52px);line-height:1.05;letter-spacing:-.025em;font-weight:700;margin-bottom:22px}
+.lede{font-size:clamp(18px,2vw,20px);color:var(--ink2);max-width:58ch;margin-bottom:30px}
+.lede b{color:var(--ink);font-weight:600}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.solid:hover{opacity:.86}
+.btn.ghost:hover{background:var(--plane2)}
+.fig{border:1.5px solid var(--ink);background:var(--plane2);padding:14px}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{font-size:14px;color:var(--ink2);margin-top:10px;line-height:1.45}
+.fig .n{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
+.fig .c{fill:var(--ink)}
+.fig .p{fill:var(--plane)}
+.fig .l{stroke:var(--ink);stroke-width:1.2;fill:none}
+.fig .d{stroke:var(--ink2);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fig text{fill:var(--ink);font:500 12px 'Hanken Grotesk',sans-serif}
+.fig text.inv{fill:var(--bg);font-weight:600}
+.fig text.s{fill:var(--ink2);font-size:11px;font-weight:400}
+/* figures band */
+.band{background:var(--plane)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stats div{padding:28px 20px;border-left:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font-size:clamp(30px,4vw,44px);line-height:1;letter-spacing:-.02em;margin-bottom:8px}
+.stats span{font-size:15px;color:var(--ink2);line-height:1.4;display:block}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0;padding-left:0}}
+/* sections */
+section{padding:clamp(56px,8vw,96px) 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.022em;font-weight:700;margin-bottom:14px;max-width:24ch}
+.sub{color:var(--ink2);max-width:62ch;margin-bottom:40px;font-size:18px}
+h3{font-size:21px;line-height:1.25;letter-spacing:-.012em;font-weight:700;margin-bottom:8px}
+/* services */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
+.svc{background:var(--bg);padding:28px 26px;display:flex;flex-direction:column;gap:12px}
+.svc p{color:var(--ink2);font-size:16px}
+.svc .proof{font-size:14.5px;color:var(--ink);border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:3px 9px;background:var(--plane2);border:1px solid var(--line)}
+/* how */
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}
+@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
+.how div{border-top:2px solid var(--ink);padding-top:16px}
+.how p{color:var(--ink2);font-size:16.5px}
+/* case study */
+.case{border:1.5px solid var(--ink)}
+.case-hd{background:var(--ink);color:var(--bg);padding:22px 28px}
+.case-hd h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:6px}
+.case-hd p{color:color-mix(in srgb,var(--bg) 72%,var(--ink));font-size:15px}
+.case-bd{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
+@media(max-width:900px){.case-bd{grid-template-columns:minmax(0,1fr)}}
+.case-main{padding:28px}
+.case-side{padding:28px;background:var(--plane2);border-left:1px solid var(--line)}
+@media(max-width:900px){.case-side{border-left:0;border-top:1px solid var(--line)}}
+.case h4{font-size:16px;font-weight:700;margin:22px 0 8px}
+.case h4:first-child{margin-top:0}
+.case p,.case li{color:var(--ink2);font-size:16px}
+.case ul{padding-left:20px;display:grid;gap:7px}
+.case li::marker{color:var(--ink)}
+.kv{display:grid;gap:14px}
+.kv div{border-bottom:1px solid var(--line);padding-bottom:12px}
+.kv b{display:block;font-size:14px;color:var(--ink2);font-weight:500}
+.kv span{font-size:16.5px;font-weight:600}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:22px}
+@media(max-width:900px){.more{grid-template-columns:minmax(0,1fr)}}
+.eng{border:1px solid var(--line);padding:24px;background:var(--bg)}
+.eng .meta{font-size:14px;color:var(--ink2);margin-bottom:12px}
+.eng p{font-size:15.5px;color:var(--ink2)}
+.eng .res{font-size:14.5px;font-weight:600;color:var(--ink);margin-top:12px}
+/* projects */
+.projs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:760px){.projs{grid-template-columns:minmax(0,1fr)}}
+.pj{border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:8px}
+.pj .meta{font-size:14px;color:var(--ink2)}
+.pj p{font-size:15.5px;color:var(--ink2)}
+.pj .res{font-size:14.5px;font-weight:600;border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
+.pj .tag{align-self:flex-start;font-size:13px;font-weight:600;padding:2px 9px;background:var(--plane)}
+.pj .go{display:flex;gap:18px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.pj .go a{font-size:15px;font-weight:600;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.rest{margin-top:28px;color:var(--ink2);font-size:15.5px;max-width:90ch}
+.rest b{color:var(--ink)}
+[hidden]{display:none!important}
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px)}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.prose p{color:var(--ink2);max-width:66ch}
+.prose p+p{margin-top:16px}
+.prose b{color:var(--ink);font-weight:600}
+.tl{display:grid;gap:0;margin-top:28px;border-top:1px solid var(--line)}
+.tl div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.tl span{color:var(--ink2)}
+.sk{display:grid;gap:18px}
+.sk h4{font-size:15px;font-weight:700;margin-bottom:8px}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.creds div{background:var(--plane2);padding:16px;font-size:15px}
+.creds b{display:block}
+.creds span{color:var(--ink2);font-size:14px}
+/* contact */
+.contact{background:var(--ink);color:var(--bg);border:0}
+.contact h2{color:var(--bg)}
+.contact .sub{color:color-mix(in srgb,var(--bg) 72%,var(--ink))}
+.cl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:color-mix(in srgb,var(--bg) 22%,var(--ink));border:1px solid color-mix(in srgb,var(--bg) 22%,var(--ink))}
+@media(max-width:620px){.cl{grid-template-columns:minmax(0,1fr)}}
+.cl a{background:var(--ink);color:var(--bg);padding:20px 22px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
+.cl a:hover{background:color-mix(in srgb,var(--bg) 10%,var(--ink))}
+.cl small{font-size:14px;opacity:.7}
+.cl span{font-size:17px;font-weight:600;overflow-wrap:anywhere}
+footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--bg) 22%,var(--ink));font-size:14px;opacity:.75}
+</style>
+</head>
+<body>
+<nav>
+  <div class="w">
+    <a class="brand" href="#top">Jeel Faldu <span>· Data, AI and web</span></a>
+    <div class="links">
+      <a href="#services">What I do</a>
+      <a href="#work">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a class="k" href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="w">
+    <div>
+      <div class="avail"><i></i>Open to projects and new opportunities</div>
+      <h1>Data, AI automation and web work that holds up in production.</h1>
+      <p class="lede">I'm Jeel Faldu, based in Riverside, California. I work in <b>data analysis, data science and machine learning, AI automation, CRM management and web development</b>, with hands-on experience in healthcare services, education and hotels. This site shows what I can do and what I've done so far. My most recent work is a live multi-agent platform for a healthcare provider that handles protected health information, which I helped build and moved onto a HIPAA-compliant AWS backend.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#work">See my work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <figure class="fig" aria-label="Diagram of the home-care operations platform">
+      <svg viewBox="0 0 560 400" role="img" aria-labelledby="figt">
+        <title id="figt">One controller coordinating nine AI agents, connected to Microsoft 365, messaging, the database and AWS AI services</title>
+        <!-- users -->
+        <rect class="p" x="20" y="20" width="520" height="54"/>
+        <text x="34" y="42">People who use it</text>
+        <rect class="n" x="34" y="50" width="112" height="16"/><text class="s" x="42" y="62">Admins and HR</text>
+        <rect class="n" x="156" y="50" width="96" height="16"/><text class="s" x="164" y="62">Caregivers</text>
+        <rect class="n" x="262" y="50" width="152" height="16"/><text class="s" x="270" y="62">Families (EN and ES)</text>
+        <!-- links down -->
+        <path class="l" d="M280 74 V112"/>
+        <!-- app -->
+        <rect class="n" x="150" y="112" width="260" height="34"/>
+        <text x="166" y="134">Next.js app · portals and back office</text>
+        <path class="l" d="M280 146 V174"/>
+        <!-- controller -->
+        <rect class="c" x="185" y="174" width="190" height="40"/>
+        <text class="inv" x="204" y="199">Controller · Claude tool use</text>
+        <!-- agents -->
+        <g>
+          <path class="l" d="M280 214 V236"/>
+          <rect class="n" x="118" y="236" width="20" height="20"/><rect class="n" x="154" y="236" width="20" height="20"/><rect class="n" x="190" y="236" width="20" height="20"/>
+          <rect class="n" x="226" y="236" width="20" height="20"/><rect class="n" x="262" y="236" width="20" height="20"/><rect class="n" x="298" y="236" width="20" height="20"/>
+          <rect class="n" x="334" y="236" width="20" height="20"/><rect class="n" x="370" y="236" width="20" height="20"/><rect class="n" x="406" y="236" width="20" height="20"/>
+          <path class="d" d="M128 236 V228 H416 V236"/>
+          <text class="s" x="200" y="274">9 orchestrated LLM agents</text>
+        </g>
+        <!-- services -->
+        <path class="l" d="M128 256 V306"/><path class="l" d="M236 256 V306"/><path class="l" d="M344 256 V306"/><path class="l" d="M416 256 V306"/>
+        <rect class="n" x="20" y="306" width="148" height="46"/>
+        <text x="30" y="325">Microsoft 365</text><text class="s" x="30" y="342">SharePoint, Outlook, flows</text>
+        <rect class="n" x="180" y="306" width="112" height="46"/>
+        <text x="190" y="325">Messaging</text><text class="s" x="190" y="342">Twilio SMS, email</text>
+        <rect class="n" x="304" y="306" width="96" height="46"/>
+        <text x="314" y="325">Database</text><text class="s" x="314" y="342">Aurora Postgres</text>
+        <rect class="n" x="412" y="306" width="128" height="46"/>
+        <text x="422" y="325">AWS AI</text><text class="s" x="422" y="342">Bedrock, Transcribe</text>
+        <!-- boundary -->
+        <path class="d" d="M12 290 H548 V380 H12 Z"/>
+        <text class="s" x="20" y="374">Protected health information stays inside services covered by a signed AWS BAA or the client's Microsoft 365</text>
+      </svg>
+      <figcaption>The home-care operations platform I ship to, simplified. The client is kept private.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="band">
+  <div class="w stats">
+    <div><b>25+</b><span>end-to-end ML, AI and analytics projects shipped since July 2024</span></div>
+    <div><b>8 of 12</b><span>Code Jams won, judged on live presentations</span></div>
+    <div><b>9</b><span>orchestrated LLM agents in the live platform I work on</span></div>
+    <div><b>1</b><span>healthcare platform migration to HIPAA-compliant AWS, which I led</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="w">
+    <h2>What I can do</h2>
+    <p class="sub">Each area below is backed by real work, either in a live system or in a project you can open.</p>
+    <div class="grid">
+      <article class="svc">
+        <h3>AI agents and workflow automation</h3>
+        <p>Set up AI that takes over repetitive work like drafting, summarizing, sorting and sending reminders, connected to Microsoft 365, email, text messaging and databases. A person approves anything that matters before it goes out.</p>
+        <div class="chips"><span>Claude API</span><span>Tool use</span><span>Microsoft Graph</span><span>Power Automate</span><span>Twilio</span></div>
+        <p class="proof">Done in production: nine agents behind one controller on a live healthcare platform, wired into the client's 23 existing Power Automate flows.</p>
+      </article>
+      <article class="svc">
+        <h3>Data analysis, dashboards and reporting</h3>
+        <p>Answer questions with data, find trends and explain them in plain language. Reconcile systems that don't agree and build dashboards and audit-ready reports that show how things are going at a glance.</p>
+        <div class="chips"><span>SQL</span><span>Python</span><span>Power BI</span><span>Tableau</span><span>Streamlit</span><span>Excel PivotTables</span></div>
+        <p class="proof">Example: in my part-time school reporting role, dashboards that removed 8+ hours a week of manual compliance work and cut errors 30%.</p>
+      </article>
+      <article class="svc">
+        <h3>Customer data and CRM</h3>
+        <p>Set up or clean up a customer database so information is entered the same way every time and the reports built on it can be trusted.</p>
+        <div class="chips"><span>HubSpot</span><span>Salesforce</span><span>Data models</span><span>Governance rules</span></div>
+        <p class="proof">Example: designed a HubSpot CRM data model and data-entry standards for Zidian Partners.</p>
+      </article>
+      <article class="svc">
+        <h3>Websites and web apps</h3>
+        <p>From simple sites to full systems with logins, online forms and e-signatures, in English and Spanish.</p>
+        <div class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>FastAPI</span><span>PostgreSQL</span></div>
+        <p class="proof">Example: built a bilingual landing page, online intake forms and digital new-hire paperwork for a healthcare platform, and hand-coded this site.</p>
+      </article>
+      <article class="svc">
+        <h3>Cloud setup and data security</h3>
+        <p>Move systems to the cloud with infrastructure as code, containers, encryption and managed secrets, set up so health, financial or personal information stays protected and meets privacy rules like HIPAA.</p>
+        <div class="chips"><span>AWS</span><span>CloudFormation</span><span>Docker</span><span>IAM</span><span>KMS</span><span>HIPAA and BAAs</span></div>
+        <p class="proof">Done in production: led a healthcare platform's move off Supabase and Vercel onto AWS under a signed BAA.</p>
+      </article>
+      <article class="svc">
+        <h3>Machine learning and responsible AI</h3>
+        <p>Models that predict what is likely to happen next, like which customers may cancel, with plain explanations of what drives each prediction. If AI shapes decisions about people, I test it for bias and keep a human in charge.</p>
+        <div class="chips"><span>Scikit-learn</span><span>LightGBM</span><span>XGBoost</span><span>PyTorch</span><span>SHAP</span><span>Bias auditing</span></div>
+        <p class="proof">Examples: a churn model at 0.915 AUC-ROC, and Candor, a resume screener whose bias baseline passed with every gap under 1 point out of 100.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="w">
+    <h2>How I work</h2>
+    <p class="sub">Habits I've kept on real production work.</p>
+    <div class="how">
+      <div>
+        <h3>I start from how the work happens today</h3>
+        <p>Before writing code I learn the actual workflow: the spreadsheets, the shared drive, the inbox, the forms people fill in. On the healthcare platform that meant importing the real roster and wiring in the client's existing 23 Power Automate flows instead of replacing them.</p>
+      </div>
+      <div>
+        <h3>I ship working pieces early</h3>
+        <p>I ship in small pieces people can click on and react to, so problems surface in week one, not at the end. When something I shipped breaks, I write down the cause and the fix.</p>
+      </div>
+      <div>
+        <h3>Sensitive data is treated as sensitive</h3>
+        <p>Signed sessions, least-privilege access, encryption at rest, secrets kept out of code, and a signed BAA where the law asks for one.</p>
+      </div>
+      <div>
+        <h3>I hand it over so others can run it</h3>
+        <p>Plain-language documentation, staff training, and data kept in systems the organization controls. I ran a two-hour training session for the healthcare client's staff, and rebuilt their intake forms so they own their own submission data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="w">
+    <h2>What I've done</h2>
+    <p class="sub">Contract work for real organizations. Client names are kept private where the work involves their operations or health data.</p>
+    <article class="case">
+      <div class="case-hd">
+        <h3>Agentic operations platform for a California home-care provider</h3>
+        <p>June 2026 to now · AI Engineer / Data Scientist (contract) via Peaking Momentum · delivery engineer</p>
+      </div>
+      <div class="case-bd">
+        <div class="case-main">
+          <h4>The situation</h4>
+          <p>A California home-care provider ran HR, onboarding, care notes, reporting and staff communication across SharePoint, spreadsheets, email and automated flows, all of it touching protected health information. The platform pulls that into one place: an admin back office, staff and family portals, and an AI assistant that works from live data.</p>
+          <h4>What I built and shipped</h4>
+          <ul>
+            <li>Extended the agentic controller (Claude with tool use) with live-data tools, so it returns prioritized recommendations grounded in the provider's own records, and moved its chat memory to per-user server-side storage.</li>
+            <li>Microsoft 365 integration through Microsoft Graph: SharePoint and OneDrive browsing and search, file upload, Outlook send-as, and the client's 23 Power Automate flows.</li>
+            <li>Communications: Twilio SMS, email with a confirmation step before all-staff messages, scheduled sends, credential renewal reminders, and English and Spanish translation that requires a named person's review before it reaches forms or legal documents.</li>
+            <li>AI report drafting and voice end-of-shift notes, using speech to text plus an AI summary.</li>
+            <li>Digital staff onboarding with e-signature, server-side timestamps and a fillable W-4.</li>
+            <li>Security fixes across authentication and access control, including signed session cookies and removal of demo data from production.</li>
+          </ul>
+          <h4>The AWS migration I led</h4>
+          <p>Moved the platform off Supabase and Vercel onto AWS so all protected health information sits under a signed Business Associate Agreement: Aurora Serverless v2 through the RDS Data API, Amazon Bedrock for the AI, Amazon Transcribe streaming for voice, CloudFormation for the infrastructure (VPC, KMS, ECR, App Runner, IAM, Secrets Manager, EventBridge), and the app Dockerized and deployed to App Runner. I migrated all data and hardened security at cutover. Client files stayed in their Microsoft 365.</p>
+        </div>
+        <aside class="case-side">
+          <div class="kv">
+            <div><b>Status</b><span>Live in production</span></div>
+            <div><b>Compliance</b><span>All PHI under a signed AWS BAA</span></div>
+            <div><b>My role</b><span>Delivery engineer: features, fixes, migration, production operations</span></div>
+            <div><b>Pace</b><span>About 115 commits in the first month</span></div>
+            <div><b>Handover</b><span>Led a two-hour staff training session</span></div>
+          </div>
+          <h4>Stack</h4>
+          <div class="chips"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Supabase</span><span>Anthropic Claude</span><span>Bedrock</span><span>Transcribe</span><span>Aurora</span><span>App Runner</span><span>CloudFormation</span><span>Docker</span><span>Microsoft Graph</span><span>Twilio</span></div>
+        </aside>
+      </div>
+    </article>
+
+    <div class="more">
+      <article class="eng">
+        <h3>CRM data model and governance</h3>
+        <div class="meta">Zidian Partners · CRM Data Manager (contract) · Jan to Feb 2026</div>
+        <p>Built a HubSpot CRM data model and governance standards, replacing inconsistent manual entry with documented conventions for how data gets entered and reported.</p>
+      </article>
+      <article class="eng">
+        <h3>Student engagement modeling</h3>
+        <div class="meta">Insight7 / TripleTen · Data Scientist externship (contract) · Aug to Sep 2025</div>
+        <p>Built and evaluated Gradient Boosting and Random Forest models on educational platform data, including AI tutoring call metrics, to find what drives student engagement.</p>
+        <p class="res">85% accuracy · intervention targeting improved 25%</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="w">
+    <h2>Selected projects</h2>
+    <p class="sub">A few independent builds and competition entries that show the range of what I build. Many Code Jam projects live in teammates' repositories, which is normal for team events.</p>
+    <div class="projs">
+      <article class="pj">
+        <span class="tag">Responsible AI</span>
+        <h3>Candor: AI resume screening</h3>
+        <div class="meta">2026 · data science side, built with a partner engineer · Python, FastAPI</div>
+        <p>An AI resume screener for small businesses. It removes identifying details before scoring, returns a 0 to 100 score with a written reason, and audits its own results for bias using the four-fifths rule across gender, race, age and school prestige. I built the scoring engine, the blinding layer and the bias checks, and wrote the model card, version log and audit trail. It shortlists and never rejects: a human always decides.</p>
+        <p class="res">Bias baseline passed with every gap under 1 point out of 100 · 13 unit tests</p>
+      </article>
+      <article class="pj">
+        <span class="tag">Google AI Agents Intensive</span>
+        <h3>Biotech Trend Intelligence Platform</h3>
+        <div class="meta">Dec 2025 · built with one teammate · Python, Gemini, KMeans, Streamlit</div>
+        <p>Turns 200+ unstructured biotech articles into ranked trend clusters across therapeutics, genomics, clinical development and regulation, so non-technical readers get the picture without waiting on an analyst.</p>
+        <p class="res">+30% data reliability · 50% less preprocessing time</p>
+        <div class="go"><a href="https://biotechtrendintelligence.streamlit.app/" target="_blank" rel="noopener">Live app</a><a href="https://github.com/jeelfaldu7/bio_project" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+      <article class="pj">
+        <span class="tag">Code Jam winner</span>
+        <h3>U.S. consumer behavior under inflation</h3>
+        <div class="meta">Feb 2026 · 7-person team · OLS, Ruptures, Prophet, FRED data</div>
+        <p>Tested whether post-COVID consumer behavior is a lasting shift. An OLS model trained on pre-COVID data showed a sixfold jump in prediction error afterward, and changepoint detection found two structural breaks.</p>
+        <p class="res">6x error spike · breaks at Jan 2020 and Dec 2022</p>
+        <div class="go"><a href="https://github.com/hamedtaeb/US-Consumer-Behaviour" target="_blank" rel="noopener">GitHub</a><a href="https://drive.google.com/open?id=1qrmIKCsQfTuoeI4t9AtLnDgNgG4mPP1b" target="_blank" rel="noopener">Slides</a></div>
+      </article>
+      <article class="pj">
+        <span class="tag">Best metrics</span>
+        <h3>Customer churn prediction</h3>
+        <div class="meta">May 2025 · LightGBM, SMOTE, SHAP</div>
+        <p>Compared Logistic Regression, Random Forest, XGBoost, CatBoost and LightGBM for a telecom provider, handled class imbalance with resampling and threshold tuning, and used SHAP to show tenure, contract type and usage as the main drivers.</p>
+        <p class="res">AUC-ROC 0.915 · accuracy 89%</p>
+        <div class="go"><a href="https://github.com/jeelfaldu7/customer_churn_forecasting_for_interconnect" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+      <article class="pj">
+        <span class="tag">Audience award</span>
+        <h3>Spotify interactive dashboard</h3>
+        <div class="meta">Jun 2025 · Plotly Dash, KMeans, PCA</div>
+        <p>A deployed dashboard exploring music trends across genres and decades, with KMeans clusters of songs by audio features and a cosine-similarity track recommender.</p>
+        <div class="go"><a href="https://june-code-jam.onrender.com/" target="_blank" rel="noopener">Live app</a><a href="https://github.com/jeelfaldu7/june_code_jam" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+    </div>
+    <p class="rest"><b>More on GitHub:</b> fine-tuned transformer sentiment analysis, Wikipedia bias detection, the DayTrippr route optimizer, taxi demand forecasting, global happiness prediction, Smart Budget Planner, Spotify song popularity prediction, IMDB web scraping and movie analysis, YouTube sentiment analysis, Good Seed age verification (CNN), car ad insights dashboard, gold recovery prediction, insurance ML, Beta Bank churn, ride-sharing market analysis and more. <a href="https://github.com/jeelfaldu7" target="_blank" rel="noopener">Browse all</a></p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="w two">
+    <div class="prose">
+      <h2>About me</h2>
+      <p>I came to this work from biology. I earned a <b>B.S. in Biology, cum laude, from CSUSB</b>, where I led Supplemental Instruction for organic and general chemistry and worked as a research assistant in a neurobiology lab. That background gives me real domain knowledge in biology, biotech, ecology, climate change and energy. Before tech I spent four years as Front Desk Manager at Howard Johnson by Wyndham in Norco, where I handled billing and payroll, supervised a nine-person staff and reported the numbers to the owners. That job taught me how small businesses actually operate, and it's still how I think about who I'm building for.</p>
+      <p>Since finishing TripleTen's Data Scientist program I've shipped <b>25+ end-to-end projects</b> across healthcare, biotech, NLP, finance, education and media. I've entered 12 Code Jams and won 8: three Audience Choice awards and five Highest Judge Score wins, leading the team on several. Each one is a five-day sprint with a team of 5 to 8 that ends in a live, judged 10-minute presentation, so explaining technical work to non-technical people is something I practice on purpose.</p>
+      <p>Alongside my contract work I hold a part-time role at Think Together as <b>Data &amp; Reporting Analyst (Site Assistant)</b> for a Title I elementary school site, where I reconcile Salesforce against the district student information system and produce audit-ready compliance packets each week. The KPI dashboards I built there removed 8+ hours of manual reporting a week and cut errors by 30%.</p>
+      <p>I'm based in Riverside, California, work remotely, and I'm trilingual.</p>
+      <div class="tl">
+        <div><span>2026 to now</span>AI Engineer / Data Scientist (contract), Peaking Momentum</div>
+        <div><span>2024 to now</span>Data &amp; Reporting Analyst (Site Assistant), Think Together</div>
+        <div><span>2026</span>CRM Data Manager (contract), Zidian Partners</div>
+        <div><span>2025</span>Data Scientist externship (contract), Insight7 / TripleTen</div>
+        <div><span>2022 to 2023</span>Supplemental Instruction Leader and Research Assistant, CSUSB</div>
+        <div><span>2017 to 2021</span>Front Desk Manager, Howard Johnson by Wyndham</div>
+      </div>
+      <div class="creds">
+        <div><b>B.S. Biology, cum laude</b><span>CSUSB · Dean's List</span></div>
+        <div><b>Data Scientist Program</b><span>TripleTen · 16 sprints</span></div>
+        <div><b>AI Agents Intensive</b><span>Google · hosted on Kaggle</span></div>
+        <div><b>Data Preparation for ML</b><span>Databricks</span></div>
+        <div><b>Two associate degrees</b><span>Norco College</span></div>
+        <div><b>Code Jams</b><span>12 entered, 8 won: 3 audience awards, 5 top judge scores</span></div>
+      </div>
+    </div>
+    <div class="sk">
+      <h2>Tools I work with</h2>
+      <div><h4>Languages</h4><div class="chips"><span>Python</span><span>SQL</span><span>TypeScript</span><span>JavaScript</span><span>Bash</span></div></div>
+      <div><h4>AI and LLMs</h4><div class="chips"><span>Anthropic Claude</span><span>OpenAI</span><span>Amazon Bedrock</span><span>Google Gemini</span><span>Multi-agent orchestration</span><span>Tool use</span><span>RAG</span><span>LangChain</span><span>Vector databases</span><span>Prompt engineering</span><span>Output evaluation</span></div></div>
+      <div><h4>Machine learning</h4><div class="chips"><span>Scikit-learn</span><span>LightGBM</span><span>XGBoost</span><span>CatBoost</span><span>PyTorch</span><span>TensorFlow</span><span>HuggingFace</span><span>spaCy</span><span>SHAP</span><span>Prophet</span><span>ARIMA</span></div></div>
+      <div><h4>Apps and cloud</h4><div class="chips"><span>Next.js</span><span>React</span><span>Node.js</span><span>FastAPI</span><span>AWS</span><span>Docker</span><span>CloudFormation</span><span>Vercel</span><span>Render</span><span>CI/CD</span></div></div>
+      <div><h4>Data and reporting</h4><div class="chips"><span>PostgreSQL</span><span>MySQL</span><span>Supabase</span><span>Pandas</span><span>Tableau</span><span>Power BI</span><span>Looker</span><span>Plotly Dash</span><span>Streamlit</span></div></div>
+      <div><h4>Integrations and compliance</h4><div class="chips"><span>Microsoft Graph</span><span>SharePoint</span><span>Power Automate</span><span>Twilio</span><span>Salesforce</span><span>HubSpot</span><span>HIPAA and BAAs</span><span>PHI handling</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="w">
+    <h2>Get in touch</h2>
+    <p class="sub">Whether you're hiring, have a project in mind, or want to talk about data and AI, email me or message me on LinkedIn. I work remotely and around Riverside and the Inland Empire.</p>
+    <div class="cl">
+      <a href="mailto:jeel.faldu7@gmail.com"><small>Email</small><span>jeel.faldu7@gmail.com</span></a>
+      <a href="https://www.linkedin.com/in/jeelfaldu7/" target="_blank" rel="noopener"><small>LinkedIn</small><span>linkedin.com/in/jeelfaldu7</span></a>
+      <a href="https://github.com/jeelfaldu7" target="_blank" rel="noopener"><small>GitHub</small><span>github.com/jeelfaldu7</span></a>
+      <a href="https://www.kaggle.com/jeelfaldu7124" target="_blank" rel="noopener"><small>Kaggle</small><span>kaggle.com/jeelfaldu7124</span></a>
+    </div>
+    <footer><span>© 2026 Jeel Faldu</span><span>Riverside, CA · Remote</span></footer>
+  </div>
+</section>
+
+</body>
+</html>
