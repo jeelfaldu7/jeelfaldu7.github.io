@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=ML+Engineer+%26+Data+Scientist;Biology+%C3%97+Machine+Learning;Built+with+HTML+%2B+CSS+%2B+Vanilla+JS;No+frameworks.+Just+craft.)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=111111&center=true&vCenter=true&width=600&lines=Data+%C2%B7+AI+Automation+%C2%B7+Web+Development;What+I+can+do+and+what+I%27ve+done;Built+with+HTML+%2B+CSS+%2B+vanilla+JS)
 
 </div>
 
@@ -10,19 +10,20 @@
 
 Live site: **[jeelfaldu7.github.io](https://jeelfaldu7.github.io)**
 
-A fully custom, hand-coded portfolio built with zero frameworks - just HTML, CSS, and vanilla JavaScript. Designed to stand out on LinkedIn and leave a lasting impression on recruiters and hiring managers.
+A hand-coded, single-file portfolio built with plain HTML, CSS and a little JavaScript. It shows what I can do and what I have done: the areas I work in, a detailed case study of a production AI platform, my contract work, selected projects, and how to reach me.
 
 ---
 
 ## ✨ Features
 
-- Custom animated cursor with violet/amber hover states
-- Scroll-triggered reveal animations on every section
-- Animated stat counters that fire on scroll into view
-- Filterable project grid by category (NLP, ML, Time Series, Deep Learning, and more)
-- Responsive layout for mobile and desktop
-- Subtle grid background, floating glow blobs, and noise texture overlay
-- Zero dependencies — no React, no Tailwind, no build step
+- One `index.html`, no frameworks, no build step, one small script
+- Dark by default, with a light mode toggle that remembers the visitor's choice
+- Code-editor style hero card summarizing the production platform
+- Six featured projects up front, a Show all button for all 28, and a filter bar with live counts
+- Read more on each card and the case study, and tabs in About, so the page stays short
+- Case study with a diagram of the multi-agent platform
+- Soft scroll reveals and hover motion, turned off for visitors who prefer reduced motion
+- Responsive layout for phones, tablets and desktop, with accessible focus styles
 
 ---
 
@@ -30,13 +31,14 @@ A fully custom, hand-coded portfolio built with zero frameworks - just HTML, CSS
 
 | Section | What's inside |
 |---|---|
-| **Hero** | Name, tagline, live availability indicator, CTA buttons |
-| **Stats Strip** | 25+ projects · 8/12 Code Jam wins · 0.915 AUC-ROC · 3 Audience Awards |
-| **About** | Bio, full skill pills grouped by category |
-| **Projects** | 12 featured projects with filter bar, result metrics, and stack tags |
-| **Experience** | Timeline: Think Together, Zidian Partners, Insight7, CSUSB |
-| **Certifications** | Databricks, Google AI Agents, TripleTen, CSUSB Biology |
-| **Contact** | Email, LinkedIn, GitHub, portfolio links |
+| **Hero** | Headline, the areas I work in, availability badge, code-editor card |
+| **Stats** | 28 projects · 8 of 12 Code Jams won · 9 orchestrated agents · 8+ hours of reporting saved weekly |
+| **What I can do** | AI automation, data analysis and dashboards, CRM, websites and web apps, cloud and data security, ML and responsible AI |
+| **How I work** | Habits from real production work |
+| **What I've done** | Case study of the home-care operations platform, plus Zidian Partners and Insight7 |
+| **Projects** | 6 featured, all 28 on demand, filter bar, results and links |
+| **About** | Tabs for background, experience, education and tools |
+| **Get in touch** | Email, LinkedIn, GitHub, Kaggle |
 
 ---
 
@@ -51,13 +53,13 @@ A fully custom, hand-coded portfolio built with zero frameworks - just HTML, CSS
 
 ## 🚀 Deploy
 
-This repo deploys automatically via **GitHub Pages** from the `main` branch.
+This repo deploys automatically via **GitHub Pages** from the `main` branch. Changes go live about a minute after a push.
 
-To update the site, edit `index.html` and push to `main` - changes go live in under a minute.
+From PowerShell, inside the repo folder, run each line on its own:
 
-```bash
-git add index.html
-git commit -m "update portfolio"
+```powershell
+git add index.html README.md
+git commit -m "Update portfolio"
 git push origin main
 ```
 
@@ -67,7 +69,7 @@ git push origin main
 
 ```
 jeelfaldu7.github.io/
-└── index.html        # Entire site - single file, zero dependencies
+├── index.html        # Entire site, single file
 └── README.md         # This file
 ```
 
@@ -77,9 +79,9 @@ jeelfaldu7.github.io/
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeelfaldu7/)
 [![GitHub](https://img.shields.io/badge/GitHub-jeelfaldu7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeelfaldu7)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://jeelfaldu7.github.io)
-[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-111111?style=for-the-badge&logo=github&logoColor=white)](https://jeelfaldu7.github.io)
+[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeel.faldu7@gmail.com)
 
 ---
 
-*Part of the [jeelfaldu7](https://github.com/jeelfaldu7) GitHub profile — see the main README for the full project portfolio.*
+*Part of the [jeelfaldu7](https://github.com/jeelfaldu7) GitHub profile. See the main README for the full project list.*
